@@ -34,13 +34,10 @@ I am an MCA graduate interested in building practical applications with Python, 
 ## 🚀 Featured Projects
 
 ### 1. [AI Health Prediction](https://github.com/Birkaran716/AI-HealthPredict-Professional)
-A machine-learning-based health prediction web application built with Python and Flask. The repository currently contains the project as a ZIP archive.
+A machine-learning-based health prediction web application built with Python and Flask. The repository currently contains the project as a ZIP archive. This is an educational software project, not a substitute for professional medical advice.
 
 ### 2. [Data Analysis Training](https://github.com/Birkaran716/Data-analysis-traning)
 A collection of Python/Jupyter Notebook practice work. One notebook explores the scikit-learn diabetes dataset, data preprocessing, KNN and Logistic Regression, and model evaluation.
-
-### 3. [Gayatri — AI-Powered Adaptive Learning Platform](https://github.com/Birkaran716/Gayatri-Demo)
-An internship demonstration repository for an adaptive learning platform using course-grounded learning support.
 
 ---
 
